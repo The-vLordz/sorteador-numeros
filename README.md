@@ -1,0 +1,1 @@
+projeto feito para simular um sorteador de números ao colocar determinada quantidade de um número até outro, sorteando como foi solicitado e possuindo a função de sortear novamente com os mesmos números ou limpar todos os campos para um novo sorteio.
